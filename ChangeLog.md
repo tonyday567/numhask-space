@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.15.0.0
+
+- Replaced list-returning planar hulls with a smart, nonempty `ConvexHull`
+  representation and exact Quickhull construction.
+- Added convex union, Minkowski arithmetic, scalar actions and affine
+  transformations. Support and width measurements now consume `ConvexHull`.
+
 ## 0.14.0.0
 
 - Added `NumHask.Space.Convex` with planar convex hulls, support functions,
