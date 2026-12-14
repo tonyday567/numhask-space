@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.0.0
+
+- Added `NumHask.Space.Convex` with planar convex hulls, support functions,
+  projection widths and planar mean width.
+
 ## 0.13.3.0
 
 - Fixed `Show`/`Read` mismatch for `Point`, `Rect` and `Range` by adding

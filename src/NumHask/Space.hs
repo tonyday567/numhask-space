@@ -24,6 +24,9 @@ module NumHask.Space
     -- * Charts
     module NumHask.Space.Chart,
 
+    -- * Convex geometry
+    module NumHask.Space.Convex,
+
     -- * Instances
     module NumHask.Space.Point,
     module NumHask.Space.Range,
@@ -34,6 +37,7 @@ module NumHask.Space
 where
 
 import NumHask.Space.Chart hiding ()
+import NumHask.Space.Convex hiding ()
 import NumHask.Space.Histogram hiding ()
 import NumHask.Space.Point hiding ()
 import NumHask.Space.Range hiding ()

@@ -1,6 +1,6 @@
 cabal-version: 3.0
 name: numhask-space
-version: 0.13.3.0
+version: 0.14.0.0
 license: BSD-3-Clause
 license-file: LICENSE
 copyright: Tony Day (c) 2016
@@ -83,6 +83,7 @@ library
   exposed-modules:
     NumHask.Space
     NumHask.Space.Chart
+    NumHask.Space.Convex
     NumHask.Space.Histogram
     NumHask.Space.Point
     NumHask.Space.Range
