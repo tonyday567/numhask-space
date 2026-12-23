@@ -21,6 +21,9 @@ module NumHask.Space
     -- $space
     module NumHask.Space.Types,
 
+    -- * Certified intervals
+    module NumHask.Space.Ball,
+
     -- * Charts
     module NumHask.Space.Chart,
 
@@ -36,6 +39,7 @@ module NumHask.Space
   )
 where
 
+import NumHask.Space.Ball hiding ()
 import NumHask.Space.Chart hiding ()
 import NumHask.Space.Convex hiding ()
 import NumHask.Space.Histogram hiding ()

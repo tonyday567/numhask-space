@@ -82,6 +82,7 @@ library
 
   exposed-modules:
     NumHask.Space
+    NumHask.Space.Ball
     NumHask.Space.Chart
     NumHask.Space.Convex
     NumHask.Space.Histogram
@@ -90,3 +91,14 @@ library
     NumHask.Space.Rect
     NumHask.Space.Time
     NumHask.Space.Types
+
+test-suite certified-estimates
+  import: ghc-options-stanza
+  import: ghc2024-stanza
+  type: exitcode-stdio-1.0
+  hs-source-dirs: test
+  main-is: certified-estimates.hs
+  build-depends:
+    base >=4.14 && <5,
+    numhask >=0.10 && <0.15,
+    numhask-space

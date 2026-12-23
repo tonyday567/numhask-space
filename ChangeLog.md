@@ -2,6 +2,8 @@
 
 ## 0.15.0.0
 
+- Added exact `Ball` intervals with conservative Rational arithmetic, hulls,
+  safe intersection and reciprocal, and Table 3 certified-estimate witnesses.
 - Replaced list-returning planar hulls with a smart, nonempty `ConvexHull`
   representation and exact Quickhull construction.
 - Added convex union, Minkowski arithmetic, scalar actions and affine
